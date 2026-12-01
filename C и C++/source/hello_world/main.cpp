@@ -2,6 +2,7 @@
 
 int main()
 {
-    std::cout << "Hello, World!\n";
+    // g++ -std=c++17 -Wall -Wextra -Wpedantic main.cpp -o app
+    std::cout << "C++ environment is ready!\n";
     return 0;
 }
