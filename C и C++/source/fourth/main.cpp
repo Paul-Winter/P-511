@@ -1,25 +1,17 @@
 #include <iostream>
 
+int createExtraReserve()
+{
+    int* extra{new int{25}};    
+    const int value{*extra};    
+    delete extra;
+    extra = nullptr;
+    return value;
+}
+
 int main()
 {
     // new -> USE MEMORY -> delete -> nullptr
-
-    int* extra{new int{25}};
-
-    if (extra == nullptr)
-    {
-        std::cout << "Input error\n";
-        return 1;
-    }
-    std::cout << "Extra reserve: " << *extra << "%\n";
-
-    delete extra;
-    extra = nullptr;
-
-    if (extra == nullptr)
-    {
-        std::cout << "Buffer released\n";
-    }
-
+    std::cout << "Extra released: " << createExtraReserve() << "%\n";
     return 0;
 }
