@@ -7,5 +7,6 @@ int main()
     std::cout << "Extra reserve: " << *extra << "%\n";
     delete extra;
     extra = nullptr;
+    //delete extra;
     return 0;
 }
