@@ -23,5 +23,18 @@ int main()
     std::cout << "Count: " << readings.size() << '\n';
     std::cout << "Last: " << readings.at(readings.size() - 1) << '\n';
 
+    for (int value : readings)
+    {
+        std::cout << value << ' ';
+    }
+    std::cout << '\n';
+
+    for (int& value : readings)
+    {
+        value += 1;
+        std::cout << value << ' ';
+    }
+    std::cout << '\n';
+
     return 0;
 }
