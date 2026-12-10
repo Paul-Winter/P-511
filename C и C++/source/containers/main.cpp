@@ -21,6 +21,7 @@ int main()
     readings.push_back(15);
 
     std::cout << "Count: " << readings.size() << '\n';
+    std::cout << "Capacity = " << readings.capacity() << '\n';
     std::cout << "Last: " << readings.at(readings.size() - 1) << '\n';
 
     for (int value : readings)
@@ -35,6 +36,21 @@ int main()
         std::cout << value << ' ';
     }
     std::cout << '\n';
+
+    if (!readings.empty())
+    {
+        std::cout << "vector is not empty!" << '\n';
+        std::cout << readings.at(0) << '\n';
+    }
+    else
+    {
+        std::cout << "vector is empty! Be careful" << '\n';
+    }
+
+    readings.push_back(42);
+    readings.push_back(81);
+    std::cout << "Last: " << readings.at(readings.size() - 1) << '\n';
+    std::cout << "Capacity = " << readings.capacity() << '\n';
 
     return 0;
 }
