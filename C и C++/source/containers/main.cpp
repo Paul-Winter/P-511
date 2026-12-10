@@ -48,9 +48,19 @@ int main()
     }
 
     readings.push_back(42);
-    readings.push_back(81);
+    // readings.push_back(81);
     std::cout << "Last: " << readings.at(readings.size() - 1) << '\n';
     std::cout << "Capacity = " << readings.capacity() << '\n';
+
+    // for (int step{0}; step < 8; ++step)
+    // {
+    //     readings.push_back(step * 10);
+    //     std::cout << "size = " << readings.size() <<
+    //         "; capacity = " << readings.capacity() << '\n';
+    // }
+    readings.reserve(5);
+    std::cout << "Capacity = " << readings.capacity() << '\n';
+
 
     return 0;
 }
