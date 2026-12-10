@@ -1,6 +1,7 @@
 #include <iostream>
 #include <string>
 #include <array>
+#include <vector>
 
 int main()
 {
@@ -13,6 +14,14 @@ int main()
     std::array<int, 3> batteries{76, 49, 91};
     std::cout << "Slot 1: " << batteries.at(1) << "%\n";
     std::cout << "Count: " << batteries.size() << '\n';
+
+    std::vector<int> readings;
+    readings.push_back(10);
+    readings.push_back(20);
+    readings.push_back(15);
+
+    std::cout << "Count: " << readings.size() << '\n';
+    std::cout << "Last: " << readings.at(readings.size() - 1) << '\n';
 
     return 0;
 }
