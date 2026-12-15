@@ -11,15 +11,16 @@ struct Device
 int main()
 {
     {
-        std::ofstream out{"fleet.csv"};
+        std::ofstream out{"device.json"};
         if(!out)
         {
             std::cout << "Input error\n";
             return 1;
         }
-        out << "name,battery\n";
-        out << "Rover,80\n";
-        out << "Scout,45\n";
+        out << "{\n";
+        out << "    \"name\":   \"Rover\",\n";
+        out << "    \"battery\":    80\n";
+        out << "}\n";
     }
 
     // {
