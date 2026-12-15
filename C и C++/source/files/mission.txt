@@ -1,2 +1,2 @@
-Rover 81
-Scout 47
+Rover 80
+Scout 45
