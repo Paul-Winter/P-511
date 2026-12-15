@@ -11,35 +11,36 @@ struct Device
 int main()
 {
     {
-        std::ofstream out{"mission.txt"};
+        std::ofstream out{"fleet.csv"};
         if(!out)
         {
             std::cout << "Input error\n";
             return 1;
         }
-        out << "Rover 80\n";
-        out << "Scout 45\n";
+        out << "name,battery\n";
+        out << "Rover,80\n";
+        out << "Scout,45\n";
     }
 
-    {
-        std::ifstream in{"mission.txt"};
-        if(!in)
-        {
-            std::cout << "Input error\n";
-            return 1;
-        }
+    // {
+    //     std::ifstream in{"mission.txt"};
+    //     if(!in)
+    //     {
+    //         std::cout << "Input error\n";
+    //         return 1;
+    //     }
 
-        Device device{};
-        while(in >> device.name >> device.battery)
-        {
-            if (device.battery < 0 || device.battery > 100)
-            {
-                std::cout << "Input error\n";
-                return 1;
-            }
-            std::cout << device.name << ": " << device.battery << "%\n";
-        }
-    }
+    //     Device device{};
+    //     while(in >> device.name >> device.battery)
+    //     {
+    //         if (device.battery < 0 || device.battery > 100)
+    //         {
+    //             std::cout << "Input error\n";
+    //             return 1;
+    //         }
+    //         std::cout << device.name << ": " << device.battery << "%\n";
+    //     }
+    // }
 
     return 0;
 }
