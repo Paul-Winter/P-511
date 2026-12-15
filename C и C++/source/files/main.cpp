@@ -1,16 +1,22 @@
 #include <fstream>
 #include <iostream>
+#include <string>
 
 int main()
 {
-    std::ofstream out{"mission.txt"};
-    if (!out)
+    std::ifstream in{"mission.txt"};
+    if (!in)
     {
         std::cout << "Input error\n";
         return 1;
     }
-    out << "Rover 81\n";
-    out << "Scout 47\n";
+    std::string name;
+    int battery{0};
+
+    while(in >> name >> battery)
+    {
+        std::cout << name << ": " << battery << "%\n";
+    }
 
     return 0;
 }
