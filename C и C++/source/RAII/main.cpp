@@ -25,7 +25,13 @@ int main()
 {
     std::cout << "Before block\n";
     {
-        BatteryReserve reserve{20};
+        int raw{20};
+        if (raw < 0 || raw > 100):
+        {
+            std::cout << "Input error\n";
+            return 1;
+        }
+        BatteryReserve reserve{raw};
         std::cout << "Value: " << reserve.value() << "%\n";
     }
     std::cout << "After block\n";
