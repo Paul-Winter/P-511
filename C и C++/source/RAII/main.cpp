@@ -23,7 +23,11 @@ private:
 
 int main()
 {
-    BatteryReserve reserve{20};
-    std::cout << "Value: " << reserve.value() << "%\n";
+    std::cout << "Before block\n";
+    {
+        BatteryReserve reserve{20};
+        std::cout << "Value: " << reserve.value() << "%\n";
+    }
+    std::cout << "After block\n";
     return 0;
 }
