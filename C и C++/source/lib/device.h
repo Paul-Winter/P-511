@@ -11,5 +11,6 @@ struct Device
 };
 
 void printDevice(const Device& device);
+bool isBatteryValid(const Device& device);
 
 #endif
