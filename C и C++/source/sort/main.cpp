@@ -19,6 +19,11 @@ bool hasNameRover(const Device& device)
     return device.name == "Rover";
 }
 
+bool hasNameProbe(const Device& device)
+{
+    return device.name == "Probe";
+}
+
 int main()
 {
     std::vector<Device> fleet{
@@ -48,6 +53,19 @@ int main()
     if (found != fleet.end())
     {
         std::cout << "\nFound: " << found->name << '\n';
+    }
+    else
+    {
+        std::cout << "Not found\n";
+    }
+    
+    const auto found2{
+        std::find_if(fleet.begin(), fleet.end(), hasNameProbe)
+    };
+    
+    if (found2 != fleet.end())
+    {
+        std::cout << "\nFound2: " << found2->name << '\n';
     }
     else
     {
