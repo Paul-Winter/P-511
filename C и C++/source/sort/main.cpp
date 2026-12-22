@@ -11,7 +11,7 @@ struct Device
 
 bool byBatteryLess(const Device& left, const Device& right)
 {
-    return left.battery < right.battery;
+    return left.battery > right.battery;
 }
 
 int main()
