@@ -36,7 +36,7 @@ int main()
         out << rover.name << ' ' << total << '\n';
     }
 
-    std::ifstream in{mission.txt};
+    std::ifstream in{"mission.txt"};
     if (!in)
     {
         std::cout << "Input error\n";
